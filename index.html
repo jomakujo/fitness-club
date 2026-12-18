@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerGym — Фитнес-клуб</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+  
+  <!-- Tailwind CSS (как в ТЗ) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <!-- Свой CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="container flex items-center justify-between h-16">
+      <a href="index.html" class="flex items-center gap-2 text-xl font-bold" style="color: var(--color-primary);">
+        <span class="text-2xl">💪</span>
+        PowerGym
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="index.html" class="hover:opacity-80" style="color: var(--color-primary);">Главная</a>
+        <a href="#programs" class="text-gray-600 hover:text-green-700">Программы</a>
+        <a href="#about" class="text-gray-600 hover:text-green-700">О клубе</a>
+        <a href="login.html" class="btn btn-primary px-4 py-2 text-sm">Войти</a>
+        <a href="register.html" class="btn btn-outline px-4 py-2 text-sm">Регистрация</a>
+      </nav>
+
+      <!-- Mobile buttons -->
+      <div class="flex md:hidden gap-2">
+        <a href="login.html" class="btn btn-primary px-3 py-1.5 text-sm">Войти</a>
+        <a href="register.html" class="btn btn-outline px-3 py-1.5 text-sm">Рег.</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main class="flex-grow">
+
+    <!-- HERO -->
+    <section class="hero py-16 md:py-24" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);">
+      <div class="container text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-5" style="color: #14532d;">
+          Стань сильнее<br class="hidden sm:block"> вместе с PowerGym
+        </h1>
+        <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 text-green-800/80">
+          Современный фитнес-клуб с профессиональными тренерами,<br class="hidden md:block">
+          оборудованием и программами для любого уровня
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="register.html" class="btn btn-primary px-8 py-3 text-lg">
+            Начать бесплатно
+          </a>
+          <a href="#programs" class="btn btn-outline px-8 py-3 text-lg bg-white">
+            Смотреть программы
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS (карточки на Grid) -->
+    <section id="programs" class="py-16">
+      <div class="container">
+        <h2 class="text-3xl font-bold text-center mb-2">Наши программы</h2>
+        <p class="text-center text-gray-600 mb-10">Выбери то, что подходит именно тебе</p>
+
+        <div class="cards">
+          <!-- Карточка 1 -->
+          <article class="card">
+            <span class="badge">Хит</span>
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=400&fit=crop" 
+                 alt="Силовые тренировки" 
+                 class="w-full h-48 object-cover">
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Силовые тренировки</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Набор мышечной массы и увеличение силы под контролем тренера.
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-lg" style="color: var(--color-primary);">от 3500 ₽/мес</span>
+                <a href="register.html" class="text-sm font-medium hover:underline" style="color: var(--color-primary);">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="card">
+            <span class="badge sale">−20%</span>
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=400&fit=crop" 
+                 alt="Кардио и жиросжигание" 
+                 class="w-full h-48 object-cover">
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Кардио & Жиросжигание</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Интенсивные кардио-тренировки для быстрого результата.
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-lg" style="color: var(--color-primary);">от 2900 ₽/мес</span>
+                <a href="register.html" class="text-sm font-medium hover:underline" style="color: var(--color-primary);">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&h=400&fit=crop" 
+                 alt="Йога и растяжка" 
+                 class="w-full h-48 object-cover">
+            <div class="p-5">
+              <h3 class="text-xl font-semibold mb-2">Йога & Растяжка</h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Практики для гибкости, осанки и восстановления.
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="font-bold text-lg" style="color: var(--color-primary);">от 2500 ₽/мес</span>
+                <a href="register.html" class="text-sm font-medium hover:underline" style="color: var(--color-primary);">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-16 bg-white">
+      <div class="container">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="text-3xl font-bold mb-5">Почему выбирают PowerGym?</h2>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Более 50 единиц современного оборудования</li>
+              <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Сертифицированные тренеры с опытом от 5 лет</li>
+              <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Работаем с 6:00 до 24:00 без выходных</li>
+              <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Душевые, сауна и зона отдыха</li>
+              <li class="flex gap-3"><span class="text-green-600 font-bold">✓</span> Персональные программы тренировок</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=700&h=500&fit=crop" 
+                 alt="Зал PowerGym" 
+                 class="w-full h-72 md:h-80 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <div class="flex items-center gap-2 font-bold text-lg">
+        <span>💪</span> PowerGym
+      </div>
+      <div class="flex gap-6">
+        <a href="index.html" class="hover:text-white">Главная</a>
+        <a href="login.html" class="hover:text-white">Войти</a>
+        <a href="register.html" class="hover:text-white">Регистрация</a>
+      </div>
+      <p>© 2026 PowerGym</p>
+    </div>
+  </footer>
+
+</body>
+</html>
